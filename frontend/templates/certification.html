@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Certification | Sahana P Nayakar{% endblock %}
+
+{% block content %}
+<section class="page-header">
+  <span class="page-subtitle">VERIFIED CREDENTIALS</span>
+  <h1 class="page-title">Certifications & Achievements</h1>
+</section>
+
+<div class="sections-container">
+  <div class="overview-card">
+    <div class="cert-grid">
+      {% for cert in certifications %}
+      <div class="cert-card">
+        <div class="cert-icon"><i class="{{ cert.icon_class or 'fas fa-certificate' }}"></i></div>
+        <div class="cert-info">
+          <h4>{{ cert.title }}</h4>
+          <p class="issuer">{{ cert.issuer }} &bull; {{ cert.issue_date }}</p>
+          <p class="credential-id">Credential ID: <code>{{ cert.credential_id }}</code></p>
+          <span class="badge">Verified Certificate</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

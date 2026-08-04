@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Achievements | Sahana P Nayakar{% endblock %}
+
+{% block content %}
+<section class="page-header">
+  <span class="page-subtitle">HONORS & MILESTONES</span>
+  <h1 class="page-title">Achievements</h1>
+</section>
+
+<div class="sections-container">
+  <div class="overview-card">
+    <div class="achievements-timeline">
+      {% for item in achievements %}
+      <div class="timeline-item">
+        <span class="year">{{ item.year }}</span>
+        <div class="timeline-content">
+          <h4>{{ item.title }}</h4>
+          <p>{{ item.description }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

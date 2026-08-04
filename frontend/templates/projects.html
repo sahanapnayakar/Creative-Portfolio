@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Projects | Sahana P Nayakar{% endblock %}
+
+{% block content %}
+<section class="page-header">
+  <span class="page-subtitle">PORTFOLIO WORK</span>
+  <h1 class="page-title">Featured Projects</h1>
+</section>
+
+<div class="sections-container">
+  <div class="overview-card">
+    <div class="projects-grid">
+      {% for project in projects %}
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <img src="{{ project.image_url }}" alt="{{ project.title }}" />
+          <span class="project-tag">{{ project.category }}</span>
+        </div>
+        <div class="project-content">
+          <h3>{{ project.title }}</h3>
+          <p>{{ project.description }}</p>
+          <div class="tech-stack-tags">
+            {% for tech in project.technologies.split(',') %}
+              <span class="tech-tag">{{ tech.strip() }}</span>
+            {% endfor %}
+          </div>
+          <a href="{{ project.link }}" class="btn-text" style="margin-top: 1rem; display: inline-block;">View Project <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

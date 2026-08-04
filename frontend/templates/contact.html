@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Contact | Sahana P Nayakar{% endblock %}
+
+{% block content %}
+<section class="page-header">
+  <span class="page-subtitle">GET IN TOUCH</span>
+  <h1 class="page-title">Contact Me</h1>
+</section>
+
+<div class="sections-container">
+  <div class="overview-card">
+    <div class="contact-wrapper grid-2col">
+      <div class="contact-meta">
+        <h3>Let's Connect & Collaborate</h3>
+        <p class="lead-text">Have a project idea, question, or opportunity? Feel free to submit the form below. Your message will be securely processed by the Python Flask REST API and saved to the SQLite database.</p>
+        <div class="contact-info-list">
+          <p><i class="fas fa-envelope"></i> sahana.p.nayakar@example.com</p>
+          <p><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka, India</p>
+          <p><i class="fas fa-server"></i> API Endpoint: <code>POST /api/contact</code></p>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" placeholder="Sahana Nayakar" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="sahana@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Feedback" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hello Sahana, I would like to work with you on..." required></textarea>
+          </div>
+
+          <button type="submit" id="submit-btn" class="btn-primary btn-block">
+            <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
