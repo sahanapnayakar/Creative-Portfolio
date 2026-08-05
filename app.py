@@ -11,8 +11,8 @@ app = Flask(
     static_folder=os.path.join('frontend', 'static')
 )
 
-app.config['SECRET_KEY'] = 'portfolio-creative-secret-key-2026'
-app.config['DATABASE'] = 'database.db'
+app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY', 'portfolio-creative-secret-key-2026')
+app.config['DATABASE'] = os.environ.get('DATABASE_PATH', 'database.db')
 
 CORS(app)
 
@@ -24,5 +24,6 @@ app.register_blueprint(page_bp)
 init_db(app)
 
 if __name__ == '__main__':
-    print("Starting Portfolio Web Application on http://127.0.0.1:5000")
-    app.run(debug=True, port=5000)
+    port = int(os.environ.get('PORT', 5000))
+    print(f"Starting Portfolio Web Application on http://0.0.0.0:{port}")
+    app.run(host='0.0.0.0', port=port, debug=False)

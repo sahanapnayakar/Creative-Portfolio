@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahana P Nayakar | Creative Portfolio</title>
+  <meta name="description" content="Official Creative Portfolio of Sahana P Nayakar - Full-Stack Web Developer specializing in Python, Flask, REST APIs, SQLite, and modern responsive UI design." />
+  
+  <!-- Google Fonts: Playfair Display, Pinyon Script, Outfit, Montserrat, Alex Brush, Bodoni Moda -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Pinyon+Script&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-body">
+  <!-- Background Decorative Shapes -->
+  <div class="bg-blob bg-blob--top-left" aria-hidden="true">
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path fill="none" stroke="#4A2E20" stroke-width="2" opacity="0.3" d="M38.8,-49.2C50.2,-40.1,59.3,-27.5,62.8,-13.2C66.3,1.1,64.2,17.2,56.7,30.6C49.1,44.1,36.1,55,21.1,60.1C6.2,65.2,-10.8,64.6,-26.4,58.7C-41.9,52.8,-56.1,41.7,-63.4,26.4C-70.8,11,-71.4,-8.5,-64.5,-24.5C-57.7,-40.4,-43.3,-52.7,-28.6,-59.7C-13.8,-66.7,1.4,-68.3,15.6,-64.1C29.7,-59.8,27.3,-58.3,38.8,-49.2Z" transform="translate(100 100)" />
+    </svg>
+  </div>
+
+  <div class="bg-blob bg-blob--top-right" aria-hidden="true">
+    <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+      <path fill="none" stroke="#4A2E20" stroke-width="1.5" opacity="0.25" d="M20,-10 C50,20 80,-30 110,10 C140,50 170,0 200,40" />
+      <path fill="none" stroke="#4A2E20" stroke-width="1.5" opacity="0.2" d="M10,20 C40,50 70,0 100,40 C130,80 160,30 190,70" />
+      <path fill="none" stroke="#4A2E20" stroke-width="1.5" opacity="0.15" d="M0,50 C30,80 60,30 90,70 C120,110 150,60 180,100" />
+      <path fill="none" stroke="#4A2E20" stroke-width="1.5" opacity="0.1" d="M-10,80 C20,110 50,60 80,100 C110,140 140,90 170,130" />
+    </svg>
+  </div>
+
+  <div class="bg-blob bg-blob--bottom-left" aria-hidden="true">
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#DFD4C8" opacity="0.4" d="M43.7,-56C56.1,-46.8,65.3,-33.5,69.5,-18.7C73.7,-3.9,72.9,12.5,65.8,26.2C58.8,39.9,45.4,50.8,30.6,57.7C15.8,64.6,-0.5,67.5,-16.4,63.9C-32.3,60.3,-47.9,50.2,-58.5,36.1C-69.1,22,-74.8,3.9,-72.2,-13.2C-69.6,-30.3,-58.7,-46.4,-44.4,-55.2C-30.1,-64.1,-15,-65.7,0.4,-66.3C15.8,-66.8,31.4,-65.3,43.7,-56Z" transform="translate(100 100)" />
+    </svg>
+  </div>
+
+  <div class="bg-blob bg-blob--bottom-right" aria-hidden="true">
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path fill="none" stroke="#4A2E20" stroke-width="2" opacity="0.35" d="M47.7,-53.4C60.9,-42.6,70.1,-26.3,71.2,-9.6C72.3,7.1,65.3,24.2,54.6,37.3C43.9,50.4,29.5,59.5,13.6,62.7C-2.3,65.9,-19.7,63.2,-34.5,54.8C-49.3,46.4,-61.5,32.3,-66.2,15.6C-70.9,-1.1,-68,-20.4,-58.1,-34.7C-48.2,-49,-31.3,-58.3,-14.8,-60.7C1.7,-63.1,34.5,-64.2,47.7,-53.4Z" transform="translate(100 100)" />
+    </svg>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="navbar-header">
+    <div class="navbar-container">
+      <a href="/" class="brand-logo">
+        <span class="brand-logo__text">S.N</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/" class="nav-link active">Home</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/projects" class="nav-link">Project</a>
+        <a href="/certification" class="nav-link">Certification</a>
+        <a href="/skills" class="nav-link">Skills</a>
+        <a href="/achievements" class="nav-link">Achievements</a>
+        <a href="/contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Body -->
+  <main class="main-wrapper">
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-container">
+        <!-- Left Column: Frame with Portrait Image -->
+        <div class="hero-image-wrapper">
+          <div class="frame-container">
+            <div class="frame-outer">
+              <span class="diamond-node diamond-node--top"></span>
+              <span class="diamond-node diamond-node--bottom"></span>
+              <span class="diamond-node diamond-node--left"></span>
+              <span class="diamond-node diamond-node--right"></span>
+              
+              <div class="frame-inner">
+                <img 
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" 
+                  alt="Sahana P Nayakar Portrait" 
+                  class="portrait-img"
+                />
+              </div>
+            </div>
+            
+            <div class="sparkle sparkle--bottom-left" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#3E271D" width="24" height="24">
+                <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Title Typography & Name Badge -->
+        <div class="hero-text-wrapper">
+          <div class="sparkle sparkle--top-right" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="#3E271D" width="28" height="28">
+              <path d="M14 0L17.02 10.98L28 14L17.02 17.02L14 28L10.98 17.02L0 14L10.98 10.98L14 0Z"/>
+            </svg>
+          </div>
+
+          <div class="hero-title-group">
+            <span class="script-headline">Creative</span>
+            <h1 class="serif-title">Portfolio</h1>
+          </div>
+
+          <div class="name-badge-container">
+            <div class="name-badge">
+              <span>Sahana P Nayakar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Showcase Sections -->
+    <div class="sections-container">
+      <!-- About Section Preview -->
+      <section class="overview-card" id="about">
+        <div class="card-header">
+          <span class="card-subtitle">ABOUT ME</span>
+          <h2 class="card-title">Passionate Developer & Creative Designer</h2>
+        </div>
+        <div class="card-body grid-2col">
+          <div>
+            <p class="lead-text">
+              Welcome to my creative space! I am <strong>Sahana P Nayakar</strong>, a Full-Stack Web Developer with a strong focus on clean backend architecture (Python, Flask, SQLite REST APIs) and elegant, modern frontend experiences.
+            </p>
+            <p>
+              I specialize in transforming complex requirements into intuitive, aesthetically crafted web applications. Whether crafting scalable APIs or polishing micro-interactions, I aim for excellence at every layer.
+            </p>
+          </div>
+          <div class="highlight-box">
+            <ul class="key-facts-list">
+              <li><i class="fas fa-check-circle"></i> <strong>Specialization:</strong> Full-Stack Development (Flask, Python, SQLite, JS)</li>
+              <li><i class="fas fa-check-circle"></i> <strong>Design Philosophy:</strong> Aesthetic warm layouts with responsive precision</li>
+              <li><i class="fas fa-check-circle"></i> <strong>Architecture:</strong> MVC Model & RESTful API integration</li>
+              <li><i class="fas fa-check-circle"></i> <strong>Tooling:</strong> UV Virtual Environment, Git, Modern Web Standards</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects Section Preview -->
+      <section class="overview-card" id="projects">
+        <div class="card-header">
+          <span class="card-subtitle">WORK & CODE</span>
+          <h2 class="card-title">Featured Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Creative Portfolio" />
+              <span class="project-tag">Flask + SQLite</span>
+            </div>
+            <div class="project-content">
+              <h3>Creative Portfolio Web Application</h3>
+              <p>Full-stack web application with MVC architecture, REST API contact handler, and SQLite database storage.</p>
+              <a href="/projects" class="btn-text">View Details <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Smart Analytics Dashboard" />
+              <span class="project-tag">Python & JS</span>
+            </div>
+            <div class="project-content">
+              <h3>Smart Analytics Dashboard</h3>
+              <p>Interactive data visualization portal with real-time metrics, custom widgets, and CSV export capabilities.</p>
+              <a href="/projects" class="btn-text">View Details <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1556742049-0a67e517a696?auto=format&fit=crop&w=800&q=80" alt="E-Commerce REST API Engine" />
+              <span class="project-tag">REST API</span>
+            </div>
+            <div class="project-content">
+              <h3>E-Commerce REST API Engine</h3>
+              <p>Scalable backend service powering order processing, inventory sync, and secure authentication.</p>
+              <a href="/projects" class="btn-text">View Details <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="center-action">
+          <a href="/projects" class="btn-primary">Explore All Projects</a>
+        </div>
+      </section>
+
+      <!-- Certification Section Preview -->
+      <section class="overview-card" id="certification">
+        <div class="card-header">
+          <span class="card-subtitle">CREDENTIALS</span>
+          <h2 class="card-title">Professional Certification</h2>
+        </div>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fas fa-code"></i></div>
+            <div class="cert-info">
+              <h4>Full Stack Web Development Professional</h4>
+              <p class="issuer">Coursera / Meta &bull; 2025</p>
+              <span class="badge">Verified</span>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fab fa-python"></i></div>
+            <div class="cert-info">
+              <h4>Python & Flask RESTful API Mastery</h4>
+              <p class="issuer">Udemy Academy &bull; 2024</p>
+              <span class="badge">Verified</span>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon"><i class="fas fa-paint-brush"></i></div>
+            <div class="cert-info">
+              <h4>UI/UX Design & Aesthetic Systems</h4>
+              <p class="issuer">Google Career Certificates &bull; 2024</p>
+              <span class="badge">Verified</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section Preview -->
+      <section class="overview-card" id="skills">
+        <div class="card-header">
+          <span class="card-subtitle">EXPERTISE</span>
+          <h2 class="card-title">Technical Skills</h2>
+        </div>
+        <div class="skills-flex">
+          <div class="skill-pill"><i class="fab fa-html5"></i> HTML5 & Semantic Web</div>
+          <div class="skill-pill"><i class="fab fa-css3-alt"></i> CSS3 / Modern Flex & Grid</div>
+          <div class="skill-pill"><i class="fab fa-js"></i> JavaScript ES6+</div>
+          <div class="skill-pill"><i class="fab fa-python"></i> Python 3</div>
+          <div class="skill-pill"><i class="fas fa-cubes"></i> Flask Framework</div>
+          <div class="skill-pill"><i class="fas fa-database"></i> SQLite & SQL</div>
+          <div class="skill-pill"><i class="fas fa-network-wired"></i> REST APIs</div>
+          <div class="skill-pill"><i class="fas fa-bolt"></i> UV Environment Tooling</div>
+          <div class="skill-pill"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+        </div>
+      </section>
+
+      <!-- Achievements Section Preview -->
+      <section class="overview-card" id="achievements">
+        <div class="card-header">
+          <span class="card-subtitle">RECOGNITION</span>
+          <h2 class="card-title">Key Achievements</h2>
+        </div>
+        <div class="achievements-timeline">
+          <div class="timeline-item">
+            <span class="year">2025</span>
+            <div class="timeline-content">
+              <h4>Top Academic Excellence in Computer Science</h4>
+              <p>Graduated with honors, demonstrating top-tier coding performance and software architecture skills.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2024</span>
+            <div class="timeline-content">
+              <h4>Best UI/UX Design Award - National Hackathon</h4>
+              <p>Crafted an intuitive, high-converting digital interface evaluated by industry design leaders.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Form Section -->
+      <section class="overview-card" id="contact">
+        <div class="card-header">
+          <span class="card-subtitle">GET IN TOUCH</span>
+          <h2 class="card-title">Send a Message</h2>
+        </div>
+        <div class="contact-wrapper grid-2col">
+          <div class="contact-meta">
+            <h3>Let's Collaborate</h3>
+            <p>I am available for freelance opportunities, full-stack projects, and technical consultations. Fill out the form or reach out directly.</p>
+            <div class="contact-info-list">
+              <p><i class="fas fa-envelope"></i> sahana.p.nayakar@example.com</p>
+              <p><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka, India</p>
+              <p><i class="fas fa-server"></i> Powered by Python Flask REST API & SQLite</p>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" placeholder="Sahana Nayakar" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="sahana@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Feedback" />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="4" placeholder="Hello Sahana, I would like to discuss..." required></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn" class="btn-primary btn-block">
+                <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3 class="footer-title">Sahana P Nayakar</h3>
+        <p class="footer-tagline">Creating digital experiences with beauty, precision & clean code.</p>
+      </div>
+      <div class="footer-nav">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Project</a>
+        <a href="/certification">Certification</a>
+        <a href="/skills">Skills</a>
+        <a href="/achievements">Achievements</a>
+        <a href="/contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p class="copyright">&copy; 2026 Sahana P Nayakar. Built with Python Flask, SQLite, and REST API.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification System -->
+  <div id="toast" class="toast-notification" role="alert" aria-live="polite"></div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
